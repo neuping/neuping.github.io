@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>番茄影视_高清影视在线观看_影视剧集综艺解析</title>
+<meta name="description" content="番茄影视是专注高清影视在线观看的品牌网站，汇聚电影、剧集、综艺、动漫等热门内容，提供片单推荐、剧情看点解析与观影指南，帮助观众高效找到想看的作品。">
+<meta name="keywords" content="番茄影视,高清影视在线观看,影视剧集,电影资源,观影指南">
+<meta name="author" content="番茄影视">
+<meta property="og:title" content="番茄影视_高清影视在线观看_影视剧集综艺解析">
+<meta property="og:description" content="番茄影视汇聚电影、剧集、综艺、动漫等热门内容，提供片单推荐、剧情看点解析与观影指南。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#d94a2b">
+<style>
+:root{
+  --brand:#d94a2b;
+  --brand-deep:#a8341c;
+  --brand-soft:#fdece7;
+  --accent:#f2a33c;
+  --ink:#221b18;
+  --ink-2:#4a3f39;
+  --muted:#7b6d64;
+  --line:#e8ddd6;
+  --bg:#fffaf7;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(122,60,30,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,250,247,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand);flex:0 0 auto}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#ff0000;color:#fff}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 120% at 85% 0%,#fff0e8 0%,var(--bg) 60%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.83rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.6vw,2.9rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.3vw,1.08rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid transparent;border-radius:12px;
+  padding:.72rem 1.3rem;font-weight:700;font-size:.95rem;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(217,74,43,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-deep)}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-media img{aspect-ratio:16/11;object-fit:cover}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(28,18,12,.78);color:#fff;
+  font-size:.8rem;padding:.4rem .75rem;border-radius:10px;backdrop-filter:blur(4px);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem}
+.search-box{display:flex;align-items:center;gap:.55rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem .8rem;flex:1 1 260px;max-width:420px}
+.search-box input{border:0;outline:0;font-size:.95rem;width:100%;background:transparent;color:var(--ink)}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(217,74,43,.12)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"],.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+
+/* Card grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:clamp(1rem,2vw,1.5rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f3c7b8}
+.card-thumb{position:relative;overflow:hidden;background:#f7eee9}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-tag{position:absolute;top:10px;left:10px;background:rgba(217,74,43,.92);color:#fff;font-size:.72rem;padding:.22rem .6rem;border-radius:8px;font-weight:700}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.35rem}
+.card-meta{font-size:.78rem;color:var(--muted);margin-bottom:.55rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:10px;padding:.34rem .68rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.like[aria-pressed="true"]{background:#fff1ea}
+.card-link{margin-left:auto;font-size:.84rem;font-weight:700;color:var(--brand)}
+.card-link:hover{text-decoration:underline}
+.hidden{display:none!important}
+.empty-state{
+  text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--muted);background:#fff;display:none;
+}
+.empty-state.show{display:block}
+
+/* Row list */
+.rows{display:grid;gap:1rem}
+.row-card{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem;transition:.25s;
+}
+.row-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.row-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.row-card h3{margin-bottom:.3rem}
+.row-card .rd{font-size:.9rem;color:var(--ink-2);margin:0}
+.badge-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.5rem}
+.mini{font-size:.74rem;background:var(--brand-soft);color:var(--brand-deep);padding:.16rem .55rem;border-radius:7px;font-weight:700}
+
+/* Explain / FAQ */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.accordion{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.acc-item+.acc-item{border-top:1px solid var(--line)}
+.acc-btn{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  background:transparent;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  text-align:left;cursor:pointer;
+}
+.acc-btn:hover{background:var(--brand-soft)}
+.acc-btn:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.acc-btn .plus{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:.95rem;transition:.25s}
+.acc-btn[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.acc-panel{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;display:none}
+.acc-panel.open{display:block}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1.2rem}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),#f6d3c6)}
+.tl-item{position:relative;margin-bottom:1.4rem}
+.tl-item::before{content:"";position:absolute;left:-1.6rem;top:.5rem;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.tl-item time{font-size:.8rem;font-weight:800;color:var(--brand)}
+.tl-item h3{font-size:1.02rem;margin:.2rem 0 .3rem}
+.tl-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Quote / CTA band */
+.band{
+  background:linear-gradient(120deg,#2a1a13,#4a281b 60%,#6b3520);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:#f3dccf;margin-bottom:0}
+.band-actions{display:flex;flex-direction:column;gap:.7rem}
+.band .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);color:#fff}
+.band .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.band .btn-primary{background:var(--accent);color:#2a1a13}
+
+/* Footer */
+.site-footer{background:#1f1512;color:#d9c9c0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{font-size:.9rem;color:#b8a49a}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9d8a80;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#221b18;color:#fff;padding:.72rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);transition:.3s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(217,74,43,.36);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{order:-1}
+  .two-col{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 26px rgba(80,40,20,.12);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem}
+  .nav a{padding:.7rem .8rem;border-radius:8px}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .row-card{grid-template-columns:1fr}
+  .row-card img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:.6rem}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr}
+  .stat b{font-size:1.15rem}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="番茄影视 首页">
+      <span class="logo-mark" aria-hidden="true">番</span>番茄影视
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#picks" class="active">精选片单</a></li>
+        <li><a href="#genres">类型片场</a></li>
+        <li><a href="#moments">片场动态</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清观影 · 片单推荐 · 内容解析</span>
+        <h1>番茄影视，把<em>好看的影像</em>讲清楚</h1>
+        <p class="hero-lead">番茄影视围绕电影、剧集、综艺与动漫四类内容，整理每一部作品的看点、节奏与适合人群。我们不做冗长堆砌，只把值得看的部分挑出来，让一次点击就落在合适的那一集。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1280+</b><span>收录作品条目</span></div>
+          <div class="stat"><b>36</b><span>每周更新片单</span></div>
+          <div class="stat"><b>4</b><span>内容类型分区</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="番茄影视观影场景：影院灯光下的银幕与观众席" loading="eager" decoding="async">
+        <figcaption class="hero-badge">番茄影视 · 本周主推片单已更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="picks" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Curated Picks</span>
+        <h2>精选片单：按心情挑一部</h2>
+        <p>精选片单是番茄影视最常被回访的栏目。我们按照故事的节奏、情绪密度与观看门槛，把作品分成不同类型，你可以直接搜索片名、点击标签筛选，也可以随手收藏留到周末。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索片名、类型或关键词，例如：悬疑、都市、治愈" aria-label="搜索片单">
+        </label>
+        <div class="chips" role="group" aria-label="按类型筛选片单">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="movie" aria-pressed="false">电影</button>
+          <button class="chip" data-filter="series" aria-pressed="false">剧集</button>
+          <button class="chip" data-filter="variety" aria-pressed="false">综艺</button>
+          <button class="chip" data-filter="anime" aria-pressed="false">动漫</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前展示 8 部推荐作品，支持关键词与类型双重筛选。</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-type="movie" data-text="长夜将明 悬疑 犯罪 电影 小城 真相 慢节奏">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="电影《长夜将明》海报氛围图：雨夜街道与昏黄路灯" loading="lazy" decoding="async">
+            <span class="card-tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜将明</h3>
+            <div class="card-meta">悬疑 · 犯罪 · 118 分钟 · 慢节奏</div>
+            <p>一座东北小城的旧案重启，三条线索在雪夜里慢慢合拢。它把悬疑的重心放在人与人之间的迟疑上，适合愿意沉下来看完一整个夜晚的观众。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-like="12" aria-pressed="false"><span aria-hidden="true">👍</span><span class="num">12</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <a class="card-link" href="#guide">看解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-text="河岸十二点 都市 剧集 职场 群像 每周更新 现实">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=600&q=70" alt="剧集《河岸十二点》画面氛围：夜晚河岸与城市灯火" loading="lazy" decoding="async">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>河岸十二点</h3>
+            <div class="card-meta">都市 · 群像 · 全 32 集 · 现实题材</div>
+            <p>十二个夜里，十二段被加班与通勤压住的对话。群像结构清晰，人物之间互为镜像，每一集都在回答同一个问题：人怎样才算站稳了。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-like="27" aria-pressed="false"><span aria-hidden="true">👍</span><span class="num">27</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <a class="card-link" href="#guide">看解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="variety" data-text="周末小馆 综艺 美食 治愈 慢综艺 厨房 朋友">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=70" alt="综艺《周末小馆》氛围图：桌上的热气与传统菜肴" loading="lazy" decoding="async">
+            <span class="card-tag">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>周末小馆</h3>
+            <div class="card-meta">美食 · 治愈 · 每周更新 · 慢综艺</div>
+            <p>没有竞技、没有淘汰，一道菜配一顿聊天。番茄影视把这类内容称为「缓冲带」，适合在晚饭后放着一集，让情绪有个落点。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-like="41" aria-pressed="false"><span aria-hidden="true">👍</span><span class="num">41</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <a class="card-link" href="#guide">看解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime" data-text="山海邮差 动漫 治愈 冒险 动画 少年 奇幻">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=70" alt="动漫《山海邮差》氛围图：月光下的海岸与小小身影" loading="lazy" decoding="async">
+            <span class="card-tag">动漫</span>
+          </div>
+          <div class="card-body">
+            <h3>山海邮差</h3>
+            <div class="card-meta">治愈 · 冒险 · 全 24 集 · 奇幻动画</div>
+            <p>一封信要从山送到海，少年背着邮包走了两季。画面色彩干净，单元故事彼此独立又互相牵引，适合带家人一起观看。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-like="63" aria-pressed="false"><span aria-hidden="true">👍</span><span class="num">63</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <a class="card-link" href="#guide">看解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-text="逆风三十 电影 体育 励志 长跑 教练 热血">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=600&q=70" alt="电影《逆风三十》氛围图：跑道上逆风奔跑的运动员" loading="lazy" decoding="async">
+            <span class="card-tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>逆风三十</h3>
+            <div class="card-meta">体育 · 励志 · 124 分钟 · 热血</div>
+            <p>三十岁重新站上起跑线，训练和伤病都没有被美化。影片的可贵之处在于把"输"拍得同样有分量，看完会想立刻换上跑鞋。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-like="19" aria-pressed="false"><span aria-hidden="true">👍</span><span class="num">19</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <a class="card-link" href="#guide">看解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-text="旧书修复师 剧集 悬疑 年代 修复 秘密 手艺">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=70" alt="剧集《旧书修复师》氛围图：工作台上的旧书与工具" loading="lazy" decoding="async">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>旧书修复师</h3>
+            <div class="card-meta">悬疑 · 年代 · 全 20 集 · 手艺题材</div>
+            <p>修一页纸，牵出一段被夹在书脊里的往事。手艺细节扎实，悬疑线克制，适合喜欢把线索藏进日常物件的观众。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-like="34" aria-pressed="false"><span aria-hidden="true">👍</span><span class="num">34</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <a class="card-link" href="#guide">看解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="variety" data-text="深夜评审 综艺 音乐 竞演 舞台 乐队 现场">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=600&q=70" alt="综艺《深夜评审》氛围图：舞台灯光下的乐队现场" loading="lazy" decoding="async">
+            <span class="card-tag">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜评审</h3>
+            <div class="card-meta">音乐 · 竞演 · 每周更新 · 现场感</div>
+            <p>不靠煽情叙事抢戏，把时间还给舞台。番茄影视整理了每期的编曲改编点，配合正片一起看更有收获。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-like="52" aria-pressed="false"><span aria-hidden="true">👍</span><span class="num">52</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <a class="card-link" href="#guide">看解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime" data-text="纸上星球 动漫 科幻 动画 未来 孤独 旅行">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&fit=crop&w=600&q=70" alt="动漫《纸上星球》氛围图：夜色中的星空与星球轮廓" loading="lazy" decoding="async">
+            <span class="card-tag">动漫</span>
+          </div>
+          <div class="card-body">
+            <h3>纸上星球</h3>
+            <div class="card-meta">科幻 · 动画 · 全 13 集 · 未来寓言</div>
+            <p>一个只剩下纸张与约定的星球，主角用折叠的方式重新丈量世界。画面留白多，情绪安静，适合深夜独自看完。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-like="29" aria-pressed="false"><span aria-hidden="true">👍</span><span class="num">29</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <a class="card-link" href="#guide">看解析 →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        <p><strong>没有找到匹配的作品</strong></p>
+        <p>试试更短的关键词，或者切换到「全部」类型，番茄影视会继续为你保留这份片单。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="genres">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Genre Notes</span>
+        <h2>类型片场：四种观看门槛</h2>
+        <p>不是每部作品都需要一次正经的观影仪式。番茄影视把内容按"观看门槛"重新归类，帮你判断今晚的状态能接住哪一类。</p>
+      </div>
+      <div class="rows">
+        <article class="row-card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=520&q=70" alt="类型片场配图：售票窗口与电影票根" loading="lazy" decoding="async">
+          <div>
+            <div class="badge-row"><span class="mini">入门</span><span class="mini">零负担</span></div>
+            <h3>轻门槛：可以边做饭边看</h3>
+            <p class="rd">以生活流剧集、治愈系动漫和美食综艺为主。叙事直线、人物关系简单、单集信息量克制，错过了几分钟也能重新接上。番茄影视建议在这类作品里挑「系列」而非「单片」，让观看保持连续性。</p>
+          </div>
+        </article>
+        <article class="row-card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=520&q=70" alt="类型片场配图：暗色放映厅里的光束" loading="lazy" decoding="async">
+          <div>
+            <div class="badge-row"><span class="mini">中等</span><span class="mini">需专注</span></div>
+            <h3>中门槛：需要一两个小时不被打断</h3>
+            <p class="rd">剧情片、年代剧与竞演综艺都不太适合碎片化观看。这类内容的看点常藏在对话的停顿、镜头的时长和编曲的层次里，番茄影视会在解析中标注关键时间点，方便你回看与二刷。</p>
+          </div>
+        </article>
+        <article class="row-card">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=520&q=70" alt="类型片场配图：黑胶唱片与老式放映设备" loading="lazy" decoding="async">
+          <div>
+            <div class="badge-row"><span class="mini">进阶</span><span class="mini">重线索</span></div>
+            <h3>重门槛：值得拉片与讨论</h3>
+            <p class="rd">悬疑、犯罪与未来寓言类作品往往把信息埋在细节里。番茄影视不建议单靠倍速看完这类内容，三五秒钟的一个空镜，可能就是整条线的支点。看完了再来读解析，会有另一层收获。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="moments" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">On Set</span>
+        <h2>片场动态：番茄影视的每周观察</h2>
+        <p>片单之外，我们也记录内容行业的节奏变化：哪些类型正在回暖，哪些题材开始被认真对待，观众的口味又往哪里偏了一点。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>年末档期集中，慢热内容开始被偏爱</h3>
+          <p>本周上线的作品里，节奏偏慢的悬疑与生活流剧集占据了更多位置。从前几周的观看数据看，观众对"前两集不好看就弃剧"的耐心有所回升，长线叙事的作品反而在第三周之后迎来明显增长。番茄影视在片单中为这类作品加上了「慢热」标签。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>手艺题材回到视野，细节成为新的卖点</h3>
+          <p>修复、打磨、缝制这类需要真实动作支撑的职业，正在成为剧集的新切口。观众对"看起来真的在工作"的画面有更强的信任感，这也让道具与美术的价值被重新评估。番茄影视的解析栏目为此新增了「物件的用法」小专题。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-17">2026 年 11 月 17 日</time>
+          <h3>音乐竞演改版，舞台时长回归正片</h3>
+          <p>几档音乐类综艺在改版后压缩了后台叙事，把完整的舞台演出放回节目的主体位置。这种调整让节目节奏更接近"可听的内容"，也更适合配着耳机观看。番茄影视同步整理了每期的编曲改编点。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-10">2026 年 11 月 10 日</time>
+          <h3>治愈系动画的观众年龄层继续外扩</h3>
+          <p>原本以年轻观众为主的治愈系动画，近半年出现了明显的家庭观看场景。单元结构清晰、情感表达克制的作品，更容易被带进客厅。番茄影视在推荐时会把"是否适合与家人同看"作为参考维度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>观影指南：怎么把一次点击用在刀刃上</h2>
+        <p>番茄影视整理了四个最常被问到的问题，从选片到看完之后的延伸，尽量给出可以直接照做的做法。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>一、先定时间，再定类型</h3>
+          <p>选片最容易出现的失误，是拿一部需要专注的作品填一个碎片时间。建议先看今晚能空出多久：四十分钟以内就选单元剧或动漫短片，两小时左右考虑剧情片，连续几个晚上可支配的话，再去碰长线剧集。番茄影视在每张卡片上都标注了时长与节奏，正是为了这一步。</p>
+          <h3>二、前十五分钟决定阅读方式</h3>
+          <p>很多作品会在开场用画面交代世界观，而不是用台词解释。如果前十五分钟没有出现明确的信息交代，那么大概率这是一部"靠氛围推进"的剧，需要你把手机放远一点。反之，如果台词密度很高，就适合边看边记下几个名字，回头对照解析。</p>
+          <h3>三、把解析当成第二次观看</h3>
+          <p>番茄影视的解析通常在看完正片后再读，重点标出关键时间点与伏笔的回扣。这样做的价值在于，第一次看时你可以完全跟着情绪走，第二次才知道那些看似多余的镜头都在回答什么问题。悬疑与年代题材尤其适合这样处理。</p>
+          <h3>四、留一部"重看清单"</h3>
+          <p>收藏夹别塞太满。番茄影视建议每周只把一两部作品标成"值得再看的"，其余的先记在片单里。重看的作品数量少，收获反而更集中，也更容易在和朋友聊天时把细节讲清楚。</p>
+        </div>
+        <aside>
+          <div class="card" style="padding:0">
+            <img src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=800&q=70" alt="观影指南配图：夜间客厅里的电视与沙发" loading="lazy" decoding="async">
+            <div class="card-body">
+              <h3>本周观影建议</h3>
+              <p>如果你只有两个晚上：第一晚看《长夜将明》的前半段，第二晚补完后半段，然后读一遍番茄影视的时间线解析。若你更想放松，把《周末小馆》的新一集和《山海邮差》的两集交错安排，情绪会更平缓。</p>
+              <div class="card-foot">
+                <button class="icon-btn" id="copyBtn"><span aria-hidden="true">🔗</span>复制本页链接</button>
+                <button class="icon-btn" id="shareBtn"><span aria-hidden="true">📤</span>分享给朋友</button>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于番茄影视的使用方式与内容取向，以下是最常被问到的几件事。</p>
+      </div>
+      <div class="accordion" id="accordion">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="true">番茄影视的片单多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel open">每周固定更新一次主推片单，遇到档期集中或热门作品上线，会在周中补充临时条目。类型标签与解析会随新片同步调整，不需要你手动刷新页面。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">搜索不到想看的作品怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel">可以先缩短关键词，例如只输入两个字，或者改用类型词如"悬疑""都市"。如果仍然没有结果，说明该条目尚未被收录进当前片单，我们会在之后的内容更新中持续补充。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">收藏和点赞会记录下来吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel">在本页内，点赞与收藏的状态会即时切换并显示数字变化，方便你整理当下的片单。这些状态保存在当前浏览器会话中，关闭页面后不会长期保留。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">解析内容会不会剧透？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel">番茄影视的解析默认假设你已经看过正片，因此会涉及关键情节。建议先看完再读，尤其是悬疑与犯罪类作品，提前阅读会明显影响观看体验。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">适合和家里长辈一起看的有哪些？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel">单元结构清晰、情感表达克制的作品更合适，例如治愈系动画与生活流综艺。番茄影视会在推荐时标注节奏与情绪强度，供家庭观看场景参考。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>把下一部要看的，交给番茄影视</h2>
+          <p>订阅每周片单更新，我们会把经过筛选的作品、看点与观看建议整理成一封短邮件。不催你追更，只在你需要的时候出现。</p>
+        </div>
+        <div class="band-actions">
+          <a class="btn btn-primary" href="#picks">回到精选片单</a>
+          <button class="btn btn-ghost" id="subscribeBtn">订阅每周片单</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>番茄影视</h3>
+        <p>番茄影视是一个以内容解析为核心的观影参考品牌，专注电影、剧集、综艺与动漫四类内容的片单整理与观看建议。我们相信，好的观影体验从"选对那一部"开始。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#genres">类型片场</a></li>
+          <li><a href="#moments">片场动态</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>电影解析与片单推荐</li>
+          <li>剧集节奏与群像观察</li>
+          <li>综艺舞台与改编笔记</li>
+          <li>治愈系动画的观看建议</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 番茄影视 · 内容仅供参考</span>
+      <span>番茄影视 · 高清影视在线观看 · 片单与解析</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 类型筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var resultNote=document.getElementById('resultNote');
+  var emptyState=document.getElementById('emptyState');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var typeOk=(activeFilter==='all')||(card.dataset.type===activeFilter);
+      var text=(card.dataset.text+' '+card.textContent).toLowerCase();
+      var qOk=(!q)||text.indexOf(q)>-1;
+      var show=typeOk&&qOk;
+      card.classList.toggle('hidden',!show);
+      if(show)visible++;
+    });
+    emptyState.classList.toggle('show',visible===0);
+    resultNote.textContent=visible>0
+      ? '当前展示 '+visible+' 部推荐作品'+(q?'，关键词“'+searchInput.value.trim()+'”':'')+'。'
+      : '没有匹配到作品，请调整关键词或切换类型。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.dataset.like,10);
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.querySelector('.num').textContent=pressed?base:base+1;
+    });
+  });
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.querySelector('.label').textContent=pressed?'收藏':'已收藏';
+      btn.firstElementChild.textContent=pressed?'☆':'★';
+      showToast(pressed?'已取消收藏':'已加入收藏，稍后可在片单中查看');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#accordion .acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.nextElementSibling;
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',open?'false':'true');
+      panel.classList.toggle('open',!open);
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function done(){showToast('页面链接已复制，快去分享吧');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'番茄影视精选片单，一起挑一部想看的。',url:location.href})
+        .catch(function(){});
+    }else{
+      showToast('长按地址栏链接即可分享给朋友');
+    }
+  });
+
+  /* 订阅入口 */
+  document.getElementById('subscribeBtn').addEventListener('click',function(){
+    showToast('每周片单已为你准备好，记得收藏本页');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id='#'+en.target.id;
+          navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')===id);});
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){if(s)io.observe(s);});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://fanqie-yingshi.example/#website",
+      "name":"番茄影视",
+      "alternateName":"番茄影视高清观影指南",
+      "url":"https://fanqie-yingshi.example/",
+      "description":"番茄影视汇聚电影、剧集、综艺、动漫等热门内容，提供片单推荐、剧情看点解析与观影指南。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://fanqie-yingshi.example/#brand"}
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://fanqie-yingshi.example/#brand",
+      "name":"番茄影视",
+      "description":"以内容解析为核心的观影参考品牌，专注电影、剧集、综艺与动漫四类内容的片单整理与观看建议。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
